@@ -6,7 +6,8 @@
 
 ![test workflow][test-badge]
 
-> ℹ️ This is a work in progress. Some documentation is still missing. Be tuned for updates! 
+> ⚠️ **This project is archived.** It is no longer maintained, and the repository is read-only. No further updates,
+> fixes or support should be expected.
 
 ## Overview
 
